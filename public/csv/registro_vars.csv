@@ -1,0 +1,19 @@
+var,perc_reported,var_desc
+datos_generales_sexo,100,Sexo
+datos_generales_estado_civil,29.,Estado civil
+datos_generales_nacionalidad,92,Nacionalidad
+datos_generales_edad_en_anos,95.,Edad
+datos_generales_escolaridad,26.,Escolaridad
+datos_generales_habla_espanol,32.,¿Habla español?
+medios_de_contacto_telefono_o_correo_electronico,2.1,Medio de contacto
+enfoque_diferenciado_presenta_alguna_condicion_de_discapacidad,4.3,¿Tiene alguna discapacidad?
+enfoque_diferenciado_pueblo_o_comunidad_indigena,0.9,¿Pertenece a alguna comunidad indígena?
+enfoque_diferenciado_idioma_o_lengua_indigena,0.4,¿Habla alguna lengua indígena?
+enfoque_diferenciado_religion,0.9,Religión
+enfoque_diferenciado_es_persona_extranjera_en_mexico,4.2,¿Es extranjere?
+enfoque_diferenciado_es_periodista,3.5,¿Es periodista?
+enfoque_diferenciado_es_defensor_de_derechos_humanos,3.5,¿Es defensor de DD.HH.?
+enfoque_diferenciado_es_servidor_publico,3.5,¿Es servidor público?
+enfoque_diferenciado_pertenece_a_algun_sindicato,3.4,¿Pertenece a algún sindicato?
+enfoque_diferenciado_pertenece_a_la_comunidad_lgbttti_lesbico_gays_bisexuales_transgeneros_trasvestis_transexuales_e_intersexuales,3.4,¿Pertenece a la comunidad LGBT?
+enfoque_diferenciado_pertenece_a_alguna_ong_organizacion_no_gubernamental,3.5,¿Pertenece a alguna ONG?
