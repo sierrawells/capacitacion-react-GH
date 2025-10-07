@@ -2,8 +2,8 @@
 import React, { useState, useEffect } from 'react';
 import Highcharts from 'highcharts';
 import HighchartsReact from 'highcharts-react-official';
-import { queryCategCSV } from '../lib/dataFns';
-import { themeColors } from '../themeColors';
+import { queryCategCSV } from '../../utils/grafFns';
+import { themeColors } from '../../utils/grafColors';
 
 // Aquí definimos nuestro componente RegistroVars
 const RegistroVars = () => {
@@ -79,5 +79,3 @@ const RegistroVars = () => {
 };
 
 export default RegistroVars;
-
-// done.

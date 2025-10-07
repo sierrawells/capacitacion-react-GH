@@ -2,8 +2,8 @@
 import React, { useState, useEffect } from 'react';
 import Highcharts from 'highcharts';
 import HighchartsReact from 'highcharts-react-official';
-import { queryCategCSV } from '../lib/dataFns';
-import { themeColors } from '../themeColors';
+import { queryCategCSV } from '../../utils/grafFns';
+import { themeColors } from '../../utils/grafColors';
 
 // Aquí definimos nuestro componente DistPerfiles
 const DistPerfiles = () => {
@@ -16,17 +16,17 @@ const DistPerfiles = () => {
   // Maternidad & estado conyugal: maternidad_e_con
   // Sector: sector
 
-  // Aquí definimos el orden de los colores
-  let selectedColorOrder = null;
-  if (selectedCateg === 'edad'){
-    selectedColorOrder = ["60 años o más", "50 a 59 años", "40 a 49 años", "30 a 39 años", "21 a 29 años"];
-  } 
-  if (selectedCateg === 'escolaridad'){
-    selectedColorOrder = ["Doctorado", "Maestría", "Licenciatura"];
-  }
-
   // Aquí leemos y procesamos los datos del CSV
   useEffect(() => {
+    // Definimos el orden de los colores dentro del useEffect
+    let selectedColorOrder = [];
+    if (selectedCateg === 'edad'){
+      selectedColorOrder = ["60 años o más", "50 a 59 años", "40 a 49 años", "30 a 39 años", "21 a 29 años"];
+    } 
+    if (selectedCateg === 'escolaridad'){
+      selectedColorOrder = ["Doctorado", "Maestría", "Licenciatura"];
+    }
+
     queryCategCSV({
       csvFilePath: 'csv/perfiles.csv',
       axisCateg: 'group',
@@ -65,13 +65,15 @@ const DistPerfiles = () => {
     },
     yAxis: {
       min: 0,
-      max: 100,
+      max: 101,
       title: {
         text: ''
       },
       labels: {
         format: '{value}%'
-      }
+      },
+      // Break at every 10%
+      tickPositions: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
     },
     plotOptions: {
       series: {
